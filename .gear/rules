@@ -1,0 +1,2 @@
+spec: greet-l93ne.spec
+tar: . name=@name@-@version@
